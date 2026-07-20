@@ -28,6 +28,52 @@ The viewer should feel:
 
 ---
 
+# The 10 Rules
+
+Ten things you should never do with this method.
+
+## 1. Don’t make videos about every random thing you like
+
+Interest is not the bar. A topic earns a video only if it attracts the right viewer and can lead back to your business. Stay on the few territories that do.
+
+## 2. Don’t open with a long intro
+
+Speed to value is everything. Get to the tension or the payoff fast. Every second of setup before the hook lands costs you viewers.
+
+## 3. Don’t chase millions of views
+
+Chase the right views — the ones that bring customers into your business. A small, qualified audience beats a viral video full of people who will never buy.
+
+## 4. Don’t start with “I” or “me”
+
+Open with “you” and “your.” The viewer should feel the video is about them, not about you.
+
+## 5. Don’t guess what video ideas to make
+
+Guessing is a waste of time. Take the ideas your clients already love and turn those into content. (See the non-obvious + tactical standard in section 6.)
+
+## 6. Don’t overthink your editing
+
+Keep edits clean. Their only job is to help people understand what you are saying — not to show off.
+
+## 7. Don’t start with only a talking head
+
+Put 5 to 7 keywords on screen. People read faster than they hear, so the text stops the scroll. (Pairs with the on-screen text approach in section 9.)
+
+## 8. Don’t use big, fancy words
+
+If people don’t understand you, they leave. Write plainly.
+
+## 9. Don’t write boring scripts
+
+Use “but” and “so” as transitions to create tension and momentum. (See section 7.)
+
+## 10. Don’t state the obvious
+
+The only insights your viewer finds valuable are the ones that are non-obvious and highly tactical. Stating the obvious gives them no reason to stay.
+
+---
+
 # Input
 
 When given a rough idea, extract or infer:
@@ -173,7 +219,41 @@ Most [viewer group] think [obvious belief], but that is why [negative consequenc
 
 ---
 
-# 3. Add a Primer
+# 3. Stretch the Hook Wide, Then Shrink Fast
+
+The secret is not just what your first line says. It is how far your second line can shrink from it.
+
+Line one should be as broad as possible, so the maximum number of people stop scrolling.
+
+Line two should instantly shrink with specific proof, so the wrong people leave and the right people lean in.
+
+Weak (starts narrow):
+
+“3 ways to save $10k.”
+
+Strong (broad, then shrink):
+
+“The richest man in Babylon knew one thing about money that 99% of people never understood. I use it to help 500 people save $10k every month.”
+
+The first line is broad curiosity almost anyone will stop for. The second line filters with proof: who this is for, and why you can teach it.
+
+The technique demonstrated on itself:
+
+“It took me 400 rejections to learn the pickup line that works 87% of the time. I even used it with content and added 21,000 followers.”
+
+Pickup lines and rejection are broad, human curiosity. “Content” and “21,000 followers” instantly shrink the audience to creators and prove the lesson transfers.
+
+Streeka version:
+
+Weak: “3 ways to plan your training week.”
+
+Strong: “Every cyclist who blows up on race day made the same mistake six weeks earlier. I spent 18 months building an AI coach around catching it.”
+
+The stretch between line one and line two is what creates both reach and qualification. This is also why the credibility line (section 5) usually belongs immediately after the hook — it is the shrink.
+
+---
+
+# 4. Add a Primer
 
 A primer makes the viewer care before the lesson begins.
 
@@ -215,7 +295,7 @@ Example:
 
 ---
 
-# 4. Establish Credibility Quickly
+# 5. Establish Credibility Quickly
 
 Add one short credibility line early, but do not turn the script into a résumé.
 
@@ -241,7 +321,7 @@ Keep it short. The viewer only needs enough proof to keep listening.
 
 ---
 
-# 5. Deliver Net-New Value
+# 6. Deliver Net-New Value
 
 The insight must be both:
 
@@ -275,7 +355,7 @@ Every script must contain at least one line the viewer can use today.
 
 ---
 
-# 6. Use “But” and “So” Transitions
+# 7. Use “But” and “So” Transitions
 
 Avoid flat sequencing.
 
@@ -297,7 +377,7 @@ Example:
 
 ---
 
-# 7. Make the Script Jagged
+# 8. Make the Script Jagged
 
 The script should sound good out loud.
 
@@ -332,7 +412,7 @@ By Saturday, the whole week feels broken.”
 
 ---
 
-# 8. Use Different On-Screen Text and Spoken Hook
+# 9. Use Different On-Screen Text and Spoken Hook
 
 Do not simply duplicate the spoken hook on screen.
 
@@ -360,7 +440,7 @@ On-screen text:
 
 ---
 
-# 9. Prefer Warnings Over Instructions
+# 10. Prefer Warnings Over Instructions
 
 People often trust warnings more than advice.
 
@@ -392,7 +472,7 @@ Strong:
 
 ---
 
-# 10. Use Metaphor to Make Abstract Ideas Clear
+# 11. Use Metaphor to Make Abstract Ideas Clear
 
 Use a metaphor when explaining a hidden mechanism.
 
@@ -420,7 +500,7 @@ Analytics:
 
 ---
 
-# 11. Keep One Main Idea
+# 12. Keep One Main Idea
 
 Each Reel should have one clear point.
 
@@ -443,7 +523,7 @@ This video is about [one problem] for [one viewer] who wants [one outcome].
 
 ---
 
-# 12. Optional Engagement Devices
+# 13. Optional Engagement Devices
 
 Use these carefully.
 
@@ -704,6 +784,7 @@ Before finalising, check:
 | Question | Requirement |
 |---|---|
 | Does the first 3 seconds create curiosity? | Must pass |
+| Is the hook broad, then instantly narrowed with proof in line two? | Should pass |
 | Is the insight non-obvious? | Must pass |
 | Is the advice tactical? | Must pass |
 | Is there one clear idea? | Must pass |

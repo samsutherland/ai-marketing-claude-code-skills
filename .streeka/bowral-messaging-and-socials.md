@@ -121,6 +121,45 @@ as collaborator, they accept, and it lands on both profiles (roughly doubles rea
 > everyone got to the line anyway. This is what training with your club actually looks like. 🥐🚴
 > [photos] · Proud of this lot.
 
+### B4. Part 3 reel — "Generate your plan" (week of 20 Jul · **Collab post** · ⏳ needs Anthony sign-off)
+
+Third post in the series (parts 1–2 live). Publishes as an Instagram Collab: Sam tags Pastries as
+collaborator, Anthony accepts, lands on both profiles. Spoken script stays universal; the club layer
+(offer + link) lives in the caption. Distance said on camera is **150** (matches the official site and
+`streeka.com/bowral`; the Maxi Classic page says 152 but we stay consistent with our own materials).
+
+**Script (spoken):**
+> You haven't started training for Bowral yet. That's ok. It's 13 weeks away, there's still time.
+>
+> First job is the plan, and with AI the better the context, the better the result. So tell Streeka
+> four things: your goal or event, your availability, a few physiological details, and whether you
+> train to power or heart rate.
+>
+> It brings the rest itself: your recent activities, your training zones, and the coaching guardrails
+> are already built in.
+>
+> Here's mine: "I'm Sam, 45 years old, 75kg. I'm training for the Bowral Classic — 150km, 2,400m of
+> climbing, pinches at 15%. I can train [Sam's real weekday availability] and 5 hours on Sunday. I
+> train to heart rate."
+>
+> That's it. Full plan, first week on the calendar.
+>
+> Better go find my helmet…
+
+*Production: screen-record the real prompt going in and the plan generating (show, don't claim). The
+"four things / it brings the rest" lists double as on-screen text. Captions burned in.*
+
+*On-screen hook (two cards, ~1.5s each): **"13 weeks to Bowral."** → **"Haven't started training?
+That's ok."** The number carries the stakes for muted viewers; the reassurance is the pattern-interrupt.*
+
+**Caption (club layer):**
+> 13 weeks to Bowral. If you haven't started training yet, that's fine, this is the week to fix it.
+> Here's how I set up my plan in Streeka: four things it needs from you, the rest it works out itself.
+> Took about two minutes.
+> Pastries members: 20% off through to the event, how to claim (iPhone or Android) at the link in bio.
+> Pick your distance 👇 🥐🚴
+> #bowralclassic #roadtobowral #cycling
+
 ---
 
 # C. Cadence (so it doesn't become a second job)

@@ -59,71 +59,50 @@ Detect from context or ask: *"Quick pulse, full research, or strategic intellige
 
 ## Required Setup
 
-This skill orchestrates multiple tools. Verify you have:
+This skill orchestrates the tools available in this Claude Code environment — no OpenClaw, `bird` CLI, or reddit-insights MCP required:
 
-```bash
-# 1. Brave Search API (for web_search)
-# Already configured in OpenClaw by default
+| Source | Tool | Notes |
+|---|---|---|
+| **Web** | `WebSearch` + `WebFetch` | Built in. `WebSearch` returns titles/URLs; `WebFetch` reads a page. |
+| **Reddit & X/Twitter** | the gstack **`/browse`** skill | Headless browser — opens reddit.com threads and x.com search directly. Per the user's global rule, use `/browse` for all web browsing; never the chrome MCP tools. `site:reddit.com` via `WebSearch` is unreliable, so prefer `/browse` for these two. |
+| **Athlete data** (optional) | **Strava MCP** | When the topic touches the user's own training, `mcp__claude_ai_Strava__*` tools can ground insights in real activity data. |
 
-# 2. Bird CLI (for X/Twitter search)
-source ~/.openclaw/credentials/bird.env && bird search "test" -n 1
-# If this fails, install bird CLI first
-
-# 3. Reddit Insights (optional but recommended)
-# If you have reddit-insights MCP server configured, skill will use it
-# Otherwise falls back to Reddit web search via Brave
-```
-
-**Quick verification:**
-```bash
-/last30days --check-setup
-```
-
-Should return:
-- ✅ Brave Search: Available
-- ✅ Bird CLI: Available
-- ✅ Reddit Insights: Available (or "Using web search fallback")
+No API keys or paid access needed. If `/browse` isn't available in a given session, fall back to `WebSearch`/`WebFetch` and note in the report that Reddit/X coverage is degraded.
 
 ## Workflow
 
-### Step 1: Web Search (Freshness Filter = Past Month)
+### Step 1: Web Search (current month, recent results)
 ```
-web_search: "[topic] 2026" + freshness=pm
-web_search: "[topic] strategies trends current"
-web_search: "[topic] what's working"
-```
-
-**Purpose:** Get recent articles, blog posts, tools
-
-### Step 2: Reddit Search
-**If reddit-insights MCP configured:**
-```
-reddit_search: "[topic] discussions techniques"
-reddit_get_trends: "[subreddit]"
+WebSearch: "[topic] 2026"
+WebSearch: "[topic] strategies trends current"
+WebSearch: "[topic] what's working"
 ```
 
-**Otherwise:**
+**Purpose:** Get recent articles, blog posts, tools. WebSearch already biases to the current month.
+
+### Step 2: Reddit Search — via /browse
 ```
-web_search: "[topic] site:reddit.com" + freshness=pm
-web_search: "[topic] reddit.com/r/[relevant_sub]"
+/browse → reddit.com/search/?q=[topic]&sort=new&t=month
+/browse → open the 2–3 most relevant threads; read the top comments
+```
+If `/browse` is unavailable, fall back to `WebSearch: "[topic] reddit"` and `WebFetch` the thread URLs.
+
+**Purpose:** Find detailed discussions, practitioner insights, "what's actually working" threads. Niche product/practitioner forums (e.g. TrainerDay, TrainerRoad for cycling) are valid Reddit substitutes when subreddit signal is thin.
+
+### Step 3: X/Twitter Search — via /browse
+```
+/browse → x.com/search?q=[topic]&f=live   (latest)
+/browse → x.com/search?q=[topic] min_faves:50   (popular takes)
 ```
 
-**Purpose:** Find detailed discussions, practitioner insights, "what's actually working" threads
-
-### Step 3: X/Twitter Search
-```
-bird search "[topic]" -n 10
-bird search "[topic] 2026" -n 10
-bird search "[topic] best practices" -n 10
-```
-
-**Purpose:** Real-time signals, expert takes, trending threads
+**Purpose:** Real-time signals, expert takes, trending threads.
 
 ### Step 4: Deep Dive on Top Sources (Optional)
 For the 2-3 most relevant links:
 ```
-web_fetch: [article URL]
+WebFetch: [article URL]   (or /browse if the page is JS-heavy or paywalled-but-readable)
 ```
+Skip hard paywalls (auth redirects) per the public-sources-only rule.
 
 **Purpose:** Extract specific tactics, quotes, data points
 
@@ -415,7 +394,7 @@ Tactical, educational content outperforms thought leadership by 4-5×.
 1. **Use specific topics** - "AI writing tools" better than "AI"
 2. **Add context** - "for B2B SaaS" or "for developers" narrows results
 3. **Run monthly** - Track trends over time, spot shifts early
-4. **Combine with /reddit-insights** - For deeper Reddit analysis
+4. **Use /browse for deeper Reddit dives** - open and read full threads, not just snippets
 5. **Export to Notion** - Keep a trends database
 6. **Share with team** - Intelligence is more valuable when distributed
 
@@ -452,13 +431,9 @@ A good /last30days report has:
 
 ## Installation
 
-```bash
-# Copy skill to your skills directory
-cp -r last30days $HOME/.openclaw/skills/
+Already installed in this project as the `last30days/` skill folder. No external dependencies — it runs on the built-in `WebSearch`/`WebFetch` tools and the gstack `/browse` skill.
 
-# Verify dependencies
-/last30days --check-setup
-
+```
 # First run
 /last30days "your topic here"
 ```

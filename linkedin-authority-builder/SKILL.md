@@ -31,7 +31,7 @@ Detect from context or ask: *"Starter plan, full content system, or 90-day build
 
 **Before generating any strategy, load:**
 
-- [ ] **Current positioning:** One-liner, ICP, key differentiator (load from `positioning-basics` output if available)
+- [ ] **Current positioning:** One-liner, ICP, key differentiator (load from `marketing-strategy-pmm` output if available)
 - [ ] **Target audience on LinkedIn:** Specific titles, company stages, industries
 - [ ] **Posting history:** What have they tried? What worked? What didn't?
 - [ ] **Content goals:** Leads / job offers / speaking / partnerships / audience growth
@@ -39,7 +39,7 @@ Detect from context or ask: *"Starter plan, full content system, or 90-day build
 
 **Sequencing gate:**
 If positioning isn't clear yet, stop and ask:
-> "Before building a content strategy, I need your one-liner: 'I help [specific audience] with [specific outcome] through [unique approach].' Do you have this locked, or should we nail positioning first with `positioning-basics`?"
+> "Before building a content strategy, I need your one-liner: 'I help [specific audience] with [specific outcome] through [unique approach].' Do you have this locked, or should we nail positioning first with `marketing-strategy-pmm`?"
 
 Do not build a content system for an unclear position — the content will be unfocused.
 

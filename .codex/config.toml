@@ -1,0 +1,5 @@
+[mcp_servers.mixpanel]
+url = "https://mcp-eu.mixpanel.com/mcp"
+
+[mcp_servers.palmier-pro]
+url = "http://127.0.0.1:19789/mcp"

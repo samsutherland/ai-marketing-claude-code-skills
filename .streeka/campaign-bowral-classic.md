@@ -1,7 +1,10 @@
 # Campaign: Bowral Classic, Club Partnership
 
 **Created:** 2026-06-22
-**Status:** 🟡 Approval pack **sent to Anthony 2026-06-24** — awaiting yes by Fri 27 Jun for a Sun 28 Jun launch.
+**Status:** 🟢 **LIVE** (confirmed by Sam 2026-07-17) — Anthony approved; launch ride happened
+(Centennial Park, Thu 2 Jul); Instagram series parts 1–2 published. Part 3 ("generate your plan")
+drafted as the next **Collab post** — script + caption in [[bowral-messaging-and-socials]] §B4,
+**with Anthony for sign-off** before it publishes.
 **Owner:** Sam
 **Single source of truth for this collaboration. Link out; don't duplicate.**
 

@@ -31,7 +31,7 @@ Detect from context or ask: *"One message, full sequence, or full outreach syste
 
 - [ ] **Prospect name and company** — full name, company, role/title
 - [ ] **Research signals** — run tool calls first (see below); do not write without them
-- [ ] **Sender positioning** — what does the sender do, for whom, with what result? (Use `positioning-basics` output if available)
+- [ ] **Sender positioning** — what does the sender do, for whom, with what result? (Use `marketing-strategy-pmm` output if available)
 - [ ] **Platform** — LinkedIn DM, email, or both?
 - [ ] **Batch size** — how many prospects? (determines tier assignment)
 

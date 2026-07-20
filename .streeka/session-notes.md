@@ -263,7 +263,7 @@ Two angles: **roundup gap** (UK mags) and **AU founder story** (home market). Pi
 | BikeRadar | Stan Portus (Content Editor) | stanleyportus@gmail.com | UK | Roundup gap | **EMAILED 2026-06-17** |
 | Cycling Plus | Matt Baird (Editor) | matt.baird@ourmedia.co.uk *(fallback: info@bikeradar.com)* | UK | Roundup gap | **RESENT + DELIVERED 2026-06-17 to matt.baird@ourmedia.co.uk.** (First attempt to matthew.baird@immediate.co.uk bounced — wrong name + wrong publisher; it's **Matt** Baird, publisher **Our Media Ltd**, domain @ourmedia.co.uk.) Fallback if a bounce surfaces: info@bikeradar.com "FAO Matt Baird, Cycling Plus". **Watch for reply/bounce.** |
 | Bicycling Australia | Mike O'Connor (Digital Editor) | mikeoconnor@yaffa.com.au | AU | AU founder story | **EMAILED 2026-06-17 → REPLIED 2026-06-18.** Warm — referred me to his colleague **Pete Maniaty** (peterjmaniaty@gmail.com) to take a look. Routed, not endorsed; treat as a freelance lead. |
-| Bicycling Australia (referral) | Pete Maniaty (freelance writer, via Mike O'Connor) | peterjmaniaty@gmail.com | AU | AU founder story | **REVIEW CONFIRMED 2026-06-18.** Pete replied (via Mike) — happy to write up a review for BA. Asked for press pack + test account. Sam sent press pack link + **1-yr iOS comp code (MXTEJ74YXH3AEMR4FE)** 2026-06-18. Expects follow-up questions once review is underway. **Watch for: review draft / Q&A; offer Android/extra codes for colleagues.** |
+| Bicycling Australia (referral) | Pete Maniaty (freelance writer, via Mike O'Connor) | peterjmaniaty@gmail.com | AU | AU founder story | **REVIEW CONFIRMED 2026-06-18.** Pete replied (via Mike) — happy to write up a review for BA. Asked for press pack + test account. Sam sent press pack link + **1-yr iOS comp code (MXTEJ74YXH3AEMR4FE)** 2026-06-18. Expects follow-up questions once review is underway. **Update 2026-07-07 (per Sam): Pete says the review will be done next week (~week of Jul 14).** Action: confirm he has everything he needs; **prep to amplify on publish** (social + homepage "as seen in" + it feeds AI discoverability). **Watch for: review draft / Q&A; offer Android/extra codes for colleagues.** — **PUBLISHED 2026-07-13** ✅ [Tested: Streeka Virtual Coach](https://bicyclingaustralia.com.au/news/tested-streeka-virtual-coach-review-can-this-aussie-startup-rival-the-biggest-ai-coaches/). Positive verdict ("I think it's great" for riders who'll actually use it); validates the positioning (leads Sam's "apps that assume a perfect week" quote, names SAMI/chat/adapt, praises honest non-saccharine feedback). First-ever editorial coverage → hits Authority (1/5) + Category Presence (1/5). Sam sent thank-you reply 2026-07-13. **Amplification underway (see below).** |
 | Cycling Weekly | Simon Richardson (Editor) | simon.richardson@futurenet.com | UK | Roundup gap | **SENT 2026-06-17** |
 | Ride On | Nat Bromhead (Editor) | *no email anywhere* — **IG DM [@nat.bromhead.ride.on](https://www.instagram.com/nat.bromhead.ride.on/)** (bio: "DM for freelance opportunities") | AU | AU founder story | **DELIVERED 2026-06-17 via Instagram DM.** Bounce + dead-form history: first sent to nat@cyclingcontent.cc → BOUNCED (agency domain gone). Then `rideonmagazine.com.au/contact-us/` contact form confirmed **broken** (no form renders) and **no email published anywhere** on Ride On OR parent Bicycle Network (both webform-only). Working routes found: **IG DM (used — he invites it), LinkedIn [linkedin.com/in/natbromhead](https://www.linkedin.com/in/natbromhead/), Bicycle Network media line 0425 858 428.** Sent the AU founder-story pitch trimmed to DM length. **Watch IG inbox for reply.** |
 | Women Who Cycle | Nicola Rutzou (freelance) | nicola@womenwhocycle.com | AU | AU + women's niche | Low priority |
@@ -536,3 +536,43 @@ Correction to earlier docs: both viral posts ran on **Instagram**, not LinkedIn.
 - **Reels set aside** as an active task — Sam has plenty in backlog to film.
 - **Next real question = funnel conversion** (is the bucket leaking?), not more top-of-funnel reach.
 - **Still neglected, higher-leverage for user numbers:** BikeRadar pitch (drafted, never sent — #1 upside), App Store reviews (→10+), AI discoverability re-audit (due ~Jun 20), community seeding (Intervals.icu forum, Reddit — how competitor RestOrTrain actually grew).
+
+---
+
+## 60-day AI discoverability re-audit — DONE 2026-07-19
+
+**18/30 (Moderate) — +5 vs 30-day, +7 vs baseline. First time out of "Weak."** Full report:
+`ai-discoverability-reaudit-2026-07-19.md`. BA review now #2 on brand queries; Spoked queries
+owned end-to-end (#1+#2 + named recommendation); "Streeka vs X" quotes the compare cluster
+verbatim. Still absent from ALL broad category queries incl. "best AI cycling coach app
+Australia" (CCAI wins it). **Strategy change: Sydney/Australia anchor reclassified bug→lean-in**
+(Sam's call — Meta AI cites BA, "Sydney based"); Prospeo/F6S geo scrub is dead as a task.
+Next actions: GSC recrawl (/about streak-cache + "which" page), pitch aitoolsbakery.com roundup,
+consider BikeRadar re-approach with BA+Spoked-vacancy angle, build the Aussie/event AEO surface.
+90-day full re-audit 2026-08-20, target ~22/30.
+
+---
+
+## Bicycling Australia review — PUBLISHED 2026-07-13
+
+**URL:** https://bicyclingaustralia.com.au/news/tested-streeka-virtual-coach-review-can-this-aussie-startup-rival-the-biggest-ai-coaches/ — by Pete Maniaty (BA senior journalist).
+
+**Verdict: positive.** "If you're actually going to use it… I think it's great." Only reservation: $29/mo hard to justify as a novelty. Leads with Sam's quote ("I got fed up with training apps that assume a perfect week, so I built one that doesn't"), names SAMI + chat + adapt-when-life-happens, praises the honest non-saccharine feedback ("yeah, I'm looking at you Strava" / "not to be a hero"), confirms proactivity (weekly review). **First-ever editorial coverage** → directly attacks Authority (1/5) + Category Presence (1/5) from the May AI-discoverability audit.
+
+**Publish-ready pull-quotes:** "Better than generic fitness apps but cheaper than a human coach." · "It's real… it will tell you [if you mess up]." · "I actually found it genuinely useful."
+
+**Thank-you reply sent 2026-07-13** (acknowledged all 4 UX notes below).
+
+### Amplification checklist (in progress)
+1. **Homepage + `/press/` "As reviewed by Bicycling Australia"** — badge/logo + pull-quote + link. Repo: `~/git/streeka-site` (Astro).
+2. **Feed the AEO cluster** — add review URL + line to `public/llms.txt` + press page so LLMs surface "reviewed by Bicycling Australia" before the ~2026-07-20 re-audit.
+3. **Social** — StructuredSam / @streeka.cc post with best pull-quotes.
+4. **Follow-up** — offer Pete Android + extra comp codes for BA colleagues (done in thank-you? confirm).
+
+### Pete's UX feedback → PRODUCT BACKLOG (iOS, from his 2026-07-13 email)
+1. **Jump-to-today button** on the training plan (currently must scroll from week 1). Quick win. Also: glitchy scroll *repeats weeks* — Pete suspects it's linked to #3 (large point size); reproduce with big Dynamic Type.
+2. **Slow session updates** — SAMI plan changes take too long to appear on the app (e.g. a 30→45min Friday change still not showing after ride + several app restarts). Latency/refresh bug.
+3. **Large Dynamic Type breaks Planned Session screens** — Zone tabs get chopped off / hard to read. (This is the one criticism in the published review.) Needs responsive resize.
+4. **Missing rides in Weekly Summary + Power/Efficiency Insights still blank after weeks** — despite rides visible on the plan screen. Sam already shipped a .gpx cycling-detection fix (2026-07-09) so Insights *should* populate; Pete reports power/efficiency still empty — likely MyWhoosh/GEOID data has no power, or it isn't being parsed. Sam to investigate Pete's account directly.
+
+**Context:** Pete rides in the Blue Mts, trains indoors on **MyWhoosh** (no Garmin Connect sync) via a **GEOID** head unit (sister co. to **Magene**). No public API found for GEOID/Magene/MyWhoosh → manual .gpx-into-Garmin-Connect remains the workaround. Sam considering a **web version** for easier direct GPX/FIT uploads. SAMI runs on **OpenAI GPT-5.4** + 40+ custom Streeka tools/functions (per Sam's email to Pete — richer than the "OpenAI foundation model" line in the published review).

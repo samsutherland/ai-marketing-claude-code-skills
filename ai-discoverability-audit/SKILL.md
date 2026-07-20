@@ -35,7 +35,7 @@ Detect from context or ask: *"Quick scan, full audit, or deep competitive analys
 - [ ] **Geography** (local, national, global)
 - [ ] **Top 3 competitors** (real company names — for comparative testing)
 - [ ] **Prior audit results** (if any — for comparison/trending)
-- [ ] **Current positioning statement** (from `positioning-basics` if available — to compare against AI's actual description)
+- [ ] **Current positioning statement** (from `marketing-strategy-pmm` if available — to compare against AI's actual description)
 
 **If prior audit exists:** Load it and frame this as a comparison audit, not a fresh start. Produce a trend comparison at the end.
 
@@ -48,7 +48,7 @@ Before running queries, reason through:
 1. **Entity clarity check:** Is the company name distinctive, or could it be confused with another entity? Common names (e.g., "Signal") are more likely to be misattributed.
 2. **Baseline hypothesis:** Based on company size, age, and online presence — is it likely to be well-known to AI systems, partially known, or invisible?
 3. **Competitive context:** Which competitors are likely well-represented in AI training data? This informs where the gaps will be.
-4. **Positioning gap risk:** If `positioning-basics` output is available, there may be a mismatch between how the brand wants to be described and how AI actually describes it.
+4. **Positioning gap risk:** If `marketing-strategy-pmm` output is available, there may be a mismatch between how the brand wants to be described and how AI actually describes it.
 
 Output a pre-audit hypothesis:
 > "Based on company profile, I expect [strong/moderate/weak] recognition. Main risk: [misattribution / missing from category / weak authority]. Competitor most likely to dominate: [name]."

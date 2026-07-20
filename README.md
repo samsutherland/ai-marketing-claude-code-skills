@@ -5,12 +5,11 @@
 Not guides. Not courses. *Skills* — packaged expertise your AI coding agent loads and follows.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Skills](https://img.shields.io/badge/Skills-23%20Free%20%2B%2010%20Pro-green.svg)](#available-skills)
+[![Skills](https://img.shields.io/badge/Skills-65-green.svg)](#available-skills)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Native-blueviolet.svg)](#installation)
 [![Also Works](https://img.shields.io/badge/Also%20Works-OpenClaw%20%7C%20Copilot%20%7C%20Cursor-gray.svg)](#compatibility)
-[![Updated](https://img.shields.io/badge/Updated-Mar%2014%202026-brightgreen.svg)](./CHANGELOG.md)
 
-> **March 2026 — v3.1:** All 19 free skills now support `quick|standard|deep` execution modes. Get fast answers or deep audits from the same skill — no extra prompting. [See what changed →](./CHANGELOG.md)
+> **65 marketing skills** spanning strategy, content, SEO/AEO, CRO, channels, growth, and analytics — plus a handful of personal productivity skills. Most read a shared [marketing-context](./marketing-context/SKILL.md) file so you never repeat your positioning, ICP, or brand voice. [Jump to the catalog →](#available-skills)
 
 ---
 
@@ -43,193 +42,119 @@ That's it. Claude Code will now automatically use these skills when you mention 
 
 ## Available Skills
 
-### Strategy & Positioning
-
-#### 🧠 Belief Shift Architect
-Design a 90-day psychological campaign to install a belief in your audience before pitching your offer. Uses the Identity, Fear, Social Proof, Aspiration, and Enemy framework to sequence content that makes buying feel self-directed.
-
-**Use when:** "Build my campaign", "belief shift", "90-day content strategy", "make my offer feel inevitable", "engineer desire"
-
-→ [belief-shift-architect/SKILL.md](./belief-shift-architect/SKILL.md)
-
----
-
-#### 🎯 Positioning Basics
-Core positioning framework for founders and marketers. Clarify who you're for, what you do, and why you're different.
-
-**Use when:** "Help me with positioning", "Who is this for?", "What makes us different?"
-
-→ [positioning-basics/SKILL.md](./positioning-basics/SKILL.md)
-
----
-
-#### 🔍 AI Discoverability Audit
-Audit how a brand appears in AI-powered search and recommendation systems (ChatGPT, Perplexity, Claude, Gemini).
-
-**Use when:** "How do I show up in ChatGPT?", "AI search visibility", "AEO audit"
-
-→ [ai-discoverability-audit/SKILL.md](./ai-discoverability-audit/SKILL.md)
-
----
-
-#### 📚 Marketing Principles
-Apply timeless marketing and business principles from the masters (Drucker, Ogilvy, Godin, Buffett, Munger, Bezos, Jobs).
-
-**Use when:** "First principles thinking", "Should I do X?", "What would work here?", strategic decisions
-
-→ [marketing-principles/SKILL.md](./marketing-principles/SKILL.md)
-
----
-
-### Content & Authority
-
-#### 💼 LinkedIn Authority Builder
-Build a LinkedIn content system for thought leadership. Positioning, content pillars, formats, and posting rhythm.
-
-**Use when:** "LinkedIn strategy", "Build my presence", "Content system", "Thought leadership"
-
-→ [linkedin-authority-builder/SKILL.md](./linkedin-authority-builder/SKILL.md)
-
----
-
-#### 💡 Content Idea Generator
-Generate content ideas based on your positioning and ICP. Multiple frameworks for different content types.
-
-**Use when:** "What should I post?", "Content ideas", "Blog topics", "LinkedIn content"
-
-→ [content-idea-generator/SKILL.md](./content-idea-generator/SKILL.md)
-
----
-
-#### 🎙️ Voice Extractor
-Extract and document someone's authentic writing voice from samples. Create voice guides for AI training or ghostwriting.
-
-**Use when:** "Capture my voice", "Voice guide", "Write like me", "Train AI on my style"
-
-→ [voice-extractor/SKILL.md](./voice-extractor/SKILL.md) | [$9 premium version on Claw Mart →](https://www.shopclawmart.com/listings/voice-extractor-f1578cb8)
-
----
-
-#### 🧹 De-AI-ify
-Remove AI-generated jargon and restore human voice to text. Built from analyzing 1,000+ AI vs human content pieces.
-
-**Use when:** "This sounds like AI", "Make it human", "Remove AI voice", "De-robotify this"
-
-→ [de-ai-ify/SKILL.md](./de-ai-ify/SKILL.md)
-
----
-
-#### 📱 Social Card Generator
-Generate platform-specific social post variants (Twitter, LinkedIn, Reddit) from one source input. No API dependency.
-
-**Use when:** "Turn this into social posts", "Repurpose for Twitter/LinkedIn", "Create social variants"
-
-→ [social-card-gen/SKILL.md](./social-card-gen/SKILL.md)
-
----
-
-### Research & Intelligence
-
-#### 🔬 Last 30 Days Research
-Research any topic across Reddit, X, and web from the last 30 days. Current trends, real community sentiment, and actionable insights in 7 minutes vs 2 hours manual research.
-
-**Use when:** "What are people saying about X?", "Current trends in Y", "Market research", "Community sentiment"
-
-→ [last30days/SKILL.md](./last30days/SKILL.md)
-
----
-
-#### 🔎 Reddit Insights
-Search and analyze Reddit content using semantic AI search. Find user pain points, discover niche markets, validate business ideas with real user feedback.
-
-**Use when:** "Search Reddit for...", "What does Reddit think about?", "Find pain points", "Validate this idea"
-
-→ [reddit-insights/SKILL.md](./reddit-insights/SKILL.md)
-
----
-
-#### 🎬 YouTube Summarizer
-Fetch YouTube video transcripts, generate structured summaries with key insights and metadata. Supports full transcript delivery.
-
-**Use when:** "Summarize this YouTube video", "Get transcript from...", "Key takeaways from this video"
-
-→ [youtube-summarizer/SKILL.md](./youtube-summarizer/SKILL.md)
-
----
-
-#### 🔗 LinkedIn Profile Optimizer
-Audit and rewrite your LinkedIn profile to attract the right people. Scores each section, rewrites headline and about copy, and includes an AI visibility checklist for ChatGPT/Perplexity/Claude search.
-
-**Use when:** "Optimize my LinkedIn", "Rewrite my about section", "LinkedIn profile help", "AI search visibility"
-
-→ [linkedin-profile-optimizer/SKILL.md](./linkedin-profile-optimizer/SKILL.md)
-
----
-
-### Conversion & Sales
-
-#### 📄 Homepage Audit
-Quick conversion audit for any homepage or landing page. Get actionable feedback in minutes.
-
-**Use when:** "Review my homepage", "Why isn't my page converting?", "Audit my landing page"
-
-→ [homepage-audit/SKILL.md](./homepage-audit/SKILL.md)
-
----
-
-#### 📧 Cold Outreach Sequence
-Build personalized cold outreach sequences for LinkedIn and email. Research, connection requests, follow-ups, and conversion.
-
-**Use when:** "Cold outreach", "LinkedIn messages", "Prospecting sequence", "Sales emails"
-
-→ [cold-outreach-sequence/SKILL.md](./cold-outreach-sequence/SKILL.md)
-
----
-
-#### 📊 Case Study Builder
-Turn client wins into formatted case studies for proposals, social proof, and sales conversations.
-
-**Use when:** "Write a case study", "Document results", "Client success story", "Build social proof"
-
-→ [case-study-builder/SKILL.md](./case-study-builder/SKILL.md)
-
----
-
-#### ⭐ Testimonial Collector
-Systematically gather and format client testimonials for social proof.
-
-**Use when:** "Get testimonials", "Social proof", "Client quotes", "Build credibility"
-
-→ [testimonial-collector/SKILL.md](./testimonial-collector/SKILL.md)
-
----
-
-### Productivity & Operations
-
-#### 📅 Plan My Day
-Generate an energy-optimized, time-blocked daily plan based on circadian rhythm research and GTD principles.
-
-**Use when:** "Plan my day", "Time block today", "What should I work on?", "Daily schedule"
-
-→ [plan-my-day/SKILL.md](./plan-my-day/SKILL.md)
-
----
-
-#### 📧 Newsletter Creation & Curation
-Industry-adaptive B2B newsletter creation with stage, role, and geography-aware workflows.
-
-**Use when:** "Create a newsletter", "Curate content for newsletter", "B2B newsletter", "Weekly digest"
-
-→ [newsletter-creation-curation/SKILL.md](./newsletter-creation-curation/SKILL.md)
-
----
-
-#### 🚀 Go Mode
-Deep work execution mode. When you have a clear task and need to execute without distraction.
-
-**Use when:** "Go mode", "Execute this", "Let's build", "Ship it"
-
-→ [go-mode/SKILL.md](./go-mode/SKILL.md)
+**65 skills across 10 areas.** Skills load automatically when you mention a related topic — you don't invoke them by name. The tables below are a map, not a menu.
+
+**Start here:** run [marketing-context](./marketing-context/SKILL.md) once per project. It captures positioning, ICP, brand voice, and proof points into `.claude/product-marketing-context.md` — the file every other marketing skill reads before asking you anything. Not sure which skill fits? [marketing-ops](./marketing-ops/SKILL.md) and [marketing-skills](./marketing-skills/SKILL.md) route you to the right one.
+
+### 🧭 Foundations & Strategy
+
+| Skill | What it does |
+|-------|--------------|
+| [marketing-context](./marketing-context/SKILL.md) | The foundational context doc every marketing skill reads. Run first. |
+| [marketing-strategy-pmm](./marketing-strategy-pmm/SKILL.md) | Positioning (April Dunford), ICP definition, GTM, battlecards, launches |
+| [marketing-principles](./marketing-principles/SKILL.md) | Timeless strategy frameworks from the masters (Drucker, Ogilvy, Godin) |
+| [marketing-psychology](./marketing-psychology/SKILL.md) | 70+ behavioral-science mental models applied to marketing problems |
+| [marketing-ideas](./marketing-ideas/SKILL.md) | 139 proven SaaS marketing tactics, matched to your stage and resources |
+| [marketing-demand-acquisition](./marketing-demand-acquisition/SKILL.md) | Demand gen, paid-spend optimization, SEO, and partnership strategy |
+| [brand-guidelines](./brand-guidelines/SKILL.md) | Color, typography, logo, voice, and tone — document or enforce a brand system |
+
+### ✍️ Content & Copy
+
+| Skill | What it does |
+|-------|--------------|
+| [content-strategy](./content-strategy/SKILL.md) | Plan what to create — pillars, topic clusters, content calendars |
+| [content-production](./content-production/SKILL.md) | Take a topic from blank page to published-ready piece |
+| [content-humanizer](./content-humanizer/SKILL.md) | Strip AI tells and inject real brand voice into a draft |
+| [copywriting](./copywriting/SKILL.md) | Write/rewrite page copy — homepage, landing, pricing, feature, about |
+| [copy-editing](./copy-editing/SKILL.md) | Edit and polish existing copy through multiple focused passes |
+| [voice-extractor](./voice-extractor/SKILL.md) | Extract a writer's voice DNA from samples into a reusable voice guide |
+| [newsletter-creation-curation](./newsletter-creation-curation/SKILL.md) | Industry-adaptive B2B newsletter creation and curation |
+| [case-study-builder](./case-study-builder/SKILL.md) | Turn client wins into proposal, social-proof, and sales-story formats |
+| [testimonial-collector](./testimonial-collector/SKILL.md) | Gather, score, and format client testimonials systematically |
+| [prompt-engineer-toolkit](./prompt-engineer-toolkit/SKILL.md) | Versioned, A/B-tested marketing prompts + AI-content governance |
+
+### 🔍 SEO & AI Search
+
+| Skill | What it does |
+|-------|--------------|
+| [seo-audit](./seo-audit/SKILL.md) | Diagnose technical and on-page SEO issues |
+| [programmatic-seo](./programmatic-seo/SKILL.md) | Build SEO pages at scale from templates + data |
+| [schema-markup](./schema-markup/SKILL.md) | Implement/audit structured data for rich results and AI search |
+| [site-architecture](./site-architecture/SKILL.md) | URL hierarchy, internal linking, navigation, topic-cluster structure |
+| [aeo](./aeo/SKILL.md) | Optimize content to get cited by ChatGPT, Perplexity, Claude, Gemini |
+| [ai-discoverability-audit](./ai-discoverability-audit/SKILL.md) | Audit how AI assistants actually describe your brand |
+| [competitor-alternatives](./competitor-alternatives/SKILL.md) | Build "vs" and "alternative" comparison pages |
+| [app-store-optimization](./app-store-optimization/SKILL.md) | ASO — keyword research, metadata, rankings for iOS/Android |
+
+### 📈 Conversion (CRO)
+
+| Skill | What it does |
+|-------|--------------|
+| [page-cro](./page-cro/SKILL.md) | Optimize any marketing page (homepage, landing, pricing, feature, blog) |
+| [signup-flow-cro](./signup-flow-cro/SKILL.md) | Optimize signup, registration, and trial-activation flows |
+| [onboarding-cro](./onboarding-cro/SKILL.md) | Improve post-signup activation, first-run, and time-to-value |
+| [form-cro](./form-cro/SKILL.md) | Optimize non-signup forms (lead, contact, demo, checkout) |
+| [popup-cro](./popup-cro/SKILL.md) | Optimize popups, modals, overlays, slide-ins, and banners |
+| [paywall-upgrade-cro](./paywall-upgrade-cro/SKILL.md) | Optimize in-app paywalls, upgrade screens, and feature gates |
+| [ab-test-setup](./ab-test-setup/SKILL.md) | Design experiments, variants, and significance thresholds |
+
+### 🚀 Growth & Monetization
+
+| Skill | What it does |
+|-------|--------------|
+| [pricing-strategy](./pricing-strategy/SKILL.md) | Tier structure, value metrics, pricing pages, price increases |
+| [launch-strategy](./launch-strategy/SKILL.md) | Plan product/feature launches, Product Hunt, and GTM momentum |
+| [free-tool-strategy](./free-tool-strategy/SKILL.md) | Engineering-as-marketing — calculators, generators, graders for leads |
+| [referral-program](./referral-program/SKILL.md) | Design and optimize referral/affiliate programs |
+| [churn-prevention](./churn-prevention/SKILL.md) | Cancel flows, save offers, exit surveys, and dunning sequences |
+
+### 📣 Channels & Distribution
+
+| Skill | What it does |
+|-------|--------------|
+| [paid-ads](./paid-ads/SKILL.md) | Paid campaign strategy across Google, Meta, LinkedIn, X |
+| [ad-creative](./ad-creative/SKILL.md) | Generate and iterate ad copy, headlines, and creative variations |
+| [social-content](./social-content/SKILL.md) | Create/schedule posts across LinkedIn, X, Instagram, TikTok, Facebook |
+| [social-media-manager](./social-media-manager/SKILL.md) | Multi-platform social strategy, calendars, community management |
+| [x-twitter-growth](./x-twitter-growth/SKILL.md) | X/Twitter-specific growth engine — threads, algorithm, competitive intel |
+| [tweet-draft-reviewer](./tweet-draft-reviewer/SKILL.md) | Score tweet drafts against 8 voice rules and rewrite weak ones |
+| [linkedin-authority-builder](./linkedin-authority-builder/SKILL.md) | LinkedIn authority system — pillars, formats, posting rhythm |
+| [linkedin-profile-optimizer](./linkedin-profile-optimizer/SKILL.md) | Audit + rewrite a LinkedIn profile, with AI-visibility checklist |
+| [social-card-gen](./social-card-gen/SKILL.md) | Generate platform-specific social post variants from one source |
+| [email-sequence](./email-sequence/SKILL.md) | Lifecycle/nurture/drip email flows for opted-in subscribers |
+| [cold-email](./cold-email/SKILL.md) | B2B cold email — voice by seniority, deliverability, sequence scoring |
+| [cold-outreach-sequence](./cold-outreach-sequence/SKILL.md) | Combined LinkedIn + email cold outreach sequences with research tiers |
+| [webinar-marketing](./webinar-marketing/SKILL.md) | Full webinar/event funnel — registration, show-up, live-to-close |
+| [youtube-full](./youtube-full/SKILL.md) | YouTube transcripts, search, channel/playlist data (TranscriptAPI) |
+| [youtube-summarizer](./youtube-summarizer/SKILL.md) | Fetch transcripts + structured summaries (no API key) for repurposing |
+
+### 📊 Analytics & Intelligence
+
+| Skill | What it does |
+|-------|--------------|
+| [analytics-tracking](./analytics-tracking/SKILL.md) | GA4/GTM setup, event taxonomy, conversion tracking, data-quality audits |
+| [campaign-analytics](./campaign-analytics/SKILL.md) | Multi-touch attribution, funnel conversion, ROI/ROAS/CPA |
+| [social-media-analyzer](./social-media-analyzer/SKILL.md) | Engagement rates, ROI, and cross-platform benchmarking |
+| [last30days](./last30days/SKILL.md) | 30-day trend research across Reddit, X, and web |
+| [reddit-insights](./reddit-insights/SKILL.md) | Semantic Reddit search — pain points, niches, idea validation |
+
+### 🔀 Routers & Orchestration
+
+| Skill | What it does |
+|-------|--------------|
+| [marketing-ops](./marketing-ops/SKILL.md) | Central router — picks the right skill or orchestrates a multi-skill campaign |
+| [marketing-skills](./marketing-skills/SKILL.md) | Directory of the library; routes to a single specialist |
+| [content-creator](./content-creator/SKILL.md) | Deprecated redirect — routes legacy "content creator" requests |
+
+### 🗂️ Personal Productivity & Ops
+
+| Skill | What it does |
+|-------|--------------|
+| [plan-my-day](./plan-my-day/SKILL.md) | Energy-optimized, time-blocked daily plan (circadian + GTD) |
+| [daily-briefing-builder](./daily-briefing-builder/SKILL.md) | Morning brief from your Obsidian vault — priorities, content, weather |
+| [meeting-prep](./meeting-prep/SKILL.md) | Pre-meeting brief — participant research, agenda, sharp questions |
+| [go-mode](./go-mode/SKILL.md) | Autonomous goal execution — plan, confirm, execute, report |
+| [vault-cleanup-auditor](./vault-cleanup-auditor/SKILL.md) | Audit an Obsidian vault for stale drafts, dupes, and empty files |
 
 ---
 
