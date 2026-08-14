@@ -1,0 +1,4 @@
+interface:
+  display_name: "Streeka Marketing Chief of Staff"
+  short_description: "Coordinate Streeka marketing campaigns across existing skills"
+  default_prompt: "Use the Streeka marketing operating system to choose, sequence, and measure the next marketing action."

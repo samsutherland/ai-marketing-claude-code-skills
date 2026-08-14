@@ -3,3 +3,48 @@ url = "https://mcp-eu.mixpanel.com/mcp"
 
 [mcp_servers.palmier-pro]
 url = "http://127.0.0.1:19789/mcp"
+
+[mcp_servers.palmier-pro.tools.manage_project]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.get_timeline]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.get_transcript]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.get_media]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.remove_silence]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.undo]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.remove_words]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.ripple_delete_ranges]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.inspect_timeline]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.set_clip_properties]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.add_captions]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.add_texts]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.update_text]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.set_project_settings]
+approval_mode = "approve"
+
+[mcp_servers.palmier-pro.tools.add_clips]
+approval_mode = "approve"

@@ -1,2 +1,5 @@
 pro/
 .gstack/
+
+# Candidate CVs — personal contact data, do not commit
+.streeka/candidates-*/

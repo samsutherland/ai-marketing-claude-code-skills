@@ -1,5 +1,22 @@
 {
   "permissions": {
-    "allow": []
+    "allow": [
+      "mcp__palmier-pro__get_timeline",
+      "mcp__palmier-pro__get_media",
+      "mcp__palmier-pro__get_transcript",
+      "Bash(system_profiler SPFontsDataType)",
+      "Bash(/usr/bin/python3 *)",
+      "mcp__palmier-pro__inspect_timeline",
+      "mcp__palmier-pro__add_texts",
+      "mcp__palmier-pro__update_text",
+      "Bash(echo \"--- exit: $? ---\")",
+      "Bash(curl -sL -o barlow.zip \"https://fonts.google.com/download?family=Barlow%20Condensed\")",
+      "Bash(curl -sL -o atkinson.zip \"https://fonts.google.com/download?family=Atkinson%20Hyperlegible\")",
+      "Bash(file *.zip)",
+      "mcp__palmier-pro__export_project",
+      "mcp__palmier-pro__manage_exports",
+      "Read(//Users/samsutherland/Downloads/**)",
+      "Bash(/usr/bin/mdls -name kMDItemDurations -name kMDItemPixelWidth -name kMDItemPixelHeight -name kMDItemCodecs ~/Downloads/\"Untitled Project.mp4\")"
+    ]
   }
 }
