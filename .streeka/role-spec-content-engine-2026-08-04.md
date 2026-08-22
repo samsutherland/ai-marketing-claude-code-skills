@@ -170,10 +170,18 @@ Consequences to carry through:
 3. **The weekly load table below understates Line A.** It assumed generation, which costs
    minutes. Coordinating real riders costs hours and is unpredictable. Budget 4–6 h/week and
    expect the first month to yield less than planned while the ambassador layer is built.
-4. **Sam's WhatsApp groups are the starting asset**, as the original option 1 noted. The
-   hire cannot cold-start this; Sam must make the introductions in week one, which is a
-   demand on his time precisely when he has none. Do this before the contract role begins,
-   or accept that Line A starts late.
+4. ~~**Sam's WhatsApp groups are the starting asset**, as the original option 1 noted. The
+   hire cannot cold-start this; Sam must make the introductions in week one.~~
+
+   **WITHDRAWN 2026-08-15 by Sam.** The WhatsApp groups are not a viable recruiting channel —
+   it is the wrong ask of the wrong people. There is no warm-introduction route.
+
+   This makes Line A materially harder than the rest of this document assumes. Rider sourcing
+   is now **cold-start**, and the hire owns finding the channel: Instagram followers and
+   engaged viewers are the obvious first place, but the method is genuinely unsolved. Weight
+   deliverable 4b accordingly — it is no longer testing whether a candidate can direct
+   volunteers who have already been introduced, it is testing whether they can find them at
+   all. Treat a strong 4b answer as the single most valuable thing in a trial submission.
 
 The open question is whether AI-generated presenters portraying real cyclists are compatible with a
 brand whose differentiator is being cyclist-built and honest, aimed at an audience defined by
@@ -197,6 +205,12 @@ generation is a required skill at all.
 ### Line B — StructuredSam: Sam on camera, batched
 5–7 pieces a week, filmed in **one session, not daily**. The hire sends a shot list ahead of it, Sam
 films for 90–120 minutes once a week, the hire cuts everything from that.
+
+**Amended 2026-08-15 — the raw material is richer than this describes.** Sam also supplies ride
+footage **3–5 times a week** (unscripted, captured while riding anyway) and will record voiceovers
+on request. So the scarce input is the talking-head block alone; b-roll is close to continuous.
+This eases the assumption elsewhere in this document that one weekly session has to stretch across
+all fourteen pieces.
 
 ### The weekly load
 

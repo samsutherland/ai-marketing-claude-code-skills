@@ -108,6 +108,57 @@ downstream effect. Over the same 30 days the machine converted 94,472 reach into
 clicks. One hand-made post did 45 likes and 4 comments in 24 hours against 70 likes and 2
 comments from a full twelve-post batch.
 
+## 2026-08-17: A feature gate is only worth crossing if what is behind it is worth having
+
+The @streeka.cc-to-200 campaign correctly reframed 200 followers as an entry fee rather than a
+vanity metric — 200 is Instagram's hard threshold for trial reels — and then stopped one question
+short. It never asked what the fee buys.
+
+What it buys is the high-volume b-roll-and-hook line switched on for @streeka.cc. Over the 30 days
+to 2026-08-16 that line produced 86,686 reach and **4 website clicks** on @structuredsam, where it
+already runs. @streeka.cc produced **22 clicks from 1,963 reach** over the same window — 243× the
+click rate on 2% of the reach. Succeeding at the campaign would have imported the low-intent
+characteristics of one account onto the only account showing buying intent.
+
+Decision: when a campaign's objective is to unlock a capability, measure that capability's output
+where it already runs before paying to unlock it elsewhere. "What is this threshold worth?" is
+the wrong question. "What does the thing behind it actually produce?" is the right one.
+
+Confidence: high. Both sides of the comparison come from the same 30-day window in the databases
+named in `measurement.md`, and the gap is two orders of magnitude.
+
+## 2026-08-22: Snapshot a trial reel's insights before graduating it, or the result is unrecoverable
+
+A hand-cut talking-head reel was published as a trial reel to @structuredsam on 2026-08-21 and
+graduated to the main feed the next day, before any insights snapshot was taken. The trial result
+is now permanently unknowable.
+
+Instagram exposes one blended figure per media. There is no phase split, no time series, and the
+API rejects `breakdown=follow_type` on both `reach` and `views` for this media
+("Incompatible breakdowns"). Once a trial reel is graduated, non-follower and follower activity
+are summed into the same counters with no way to separate them.
+
+This produced a real analytical error, recorded here so it is not repeated: an earlier version of
+this entry claimed the post achieved 5× the account's median engagement rate. That was withdrawn.
+It divided likes accrued largely *after* graduation (main feed, warm audience) by views accrued
+largely *before* it (trial, cold audience), then benchmarked the ratio against a trial-only median.
+Three mismatched populations in one number. Nothing about relative engagement can be concluded
+from this post.
+
+Decision: pull per-reel insights immediately before graduating any trial reel, and record the
+snapshot against the post. Without it, graduating destroys the measurement — which is a real cost,
+because deciding whether the trial format suits a given content type is exactly what the trial is
+for. Row 1220 in `reels.db` is flagged in `sense_check_summary` as contaminated so it does not
+pollute growth-mode baselines.
+
+Open question, still unanswered: whether hand-made narrative underperforms on cold distribution.
+It is plausible — a confessional gives a non-follower little to grip — and it agrees with
+[2026-08-09: Real people acquire followers. Generated content does not.]. But this post did not
+test it. Answer it with the next hand-made piece, snapshotted before graduation.
+
+Confidence: high on the measurement rule, which follows from the API's behaviour and is
+reproducible. Zero on any performance claim from this post.
+
 ## 2026-07-20: Ride the news without inventing an enemy
 
 Timely category news is a useful distribution hook, but the critique must address the shared premise rather than misrepresenting a competitor's product.

@@ -19,22 +19,38 @@
 
 ## Part 1 — The decisive question (both, ask first, 10 minutes)
 
-> **"Line A of this job is real club riders on camera, not me. Say I give you five names from my
-> WhatsApp groups — riders who already like the app. Walk me through the next two weeks. How do you
-> get usable phone footage back from them, and how do you keep them doing it in month three?"**
+**AMENDED 2026-08-15 — the original version of this question handed the candidate five warm
+introductions from Sam's WhatsApp groups. That route is withdrawn: it is the wrong ask of the
+wrong people, and there is no warm-introduction channel. Asking the old question tests the easy
+version of a problem that no longer exists. Ask this instead:**
 
-This is weighted double and neither has been tested on it. Since 9 August it's the capability the
-role rests on.
+> **"Line A of this job is real club riders on camera, not me. I don't have a way of finding
+> them — I thought I'd use my own cycling groups and I've decided that doesn't work. All I have
+> is an Instagram account with a few thousand followers and some people who comment. Walk me
+> through the first month. How do you find riders, how do you get usable phone footage back, and
+> how do you keep them doing it in month three?"**
 
-**Good answer sounds like:** picks up the phone or voice-notes rather than emailing a brief. Makes
-the ask tiny and specific — one line, one take, film it on your commute. Gives them a reason that
-isn't Streeka (they look good, their club gets tagged, they get the clip for their own feed). Has a
-plan for the 60% who don't reply. Knows month three is the hard part and names an incentive —
-early access, kit, credit, a shoutout.
+This is weighted double and neither has been tested on it. Since 2026-08-09 it is the capability
+the role rests on, and since 2026-08-15 it is genuinely cold-start rather than warm.
+
+**The withdrawal raises the bar on what counts as a good answer.** Anyone can direct volunteers
+who have already been introduced. Finding them from an Instagram comment section is the actual
+job, and a candidate who only has the second half of the answer has not answered.
+
+**Good answer sounds like:** *On finding them* — mines the people already engaging (commenters,
+story repliers, anyone who has DM'd), goes to where riders already gather rather than waiting for
+them, names a specific first message, and treats the first five as a test rather than a launch.
+*On getting footage* — picks up the phone or voice-notes rather than emailing a brief. Makes the
+ask tiny and specific: one line, one take, film it on your commute. Gives them a reason that isn't
+Streeka (they look good, their club gets tagged, they get the clip for their own feed). Has a plan
+for the 60% who don't reply. Knows month three is the hard part and names an incentive — early
+access, kit, credit, a shoutout.
 
 **Bad answer sounds like:** "I'd send them a brief and a content calendar." Treats volunteers like
 staff. Assumes compliance. Has no answer for non-responders. Talks about "onboarding ambassadors"
-without describing a single message they'd actually send.
+without describing a single message they'd actually send. **And the new failure mode: skips the
+sourcing problem entirely and answers only the directing half.** If they start at "once we have the
+riders", stop them and ask again — that is the question.
 
 **Follow-up:** *"One of them sends back thirty seconds of unusable shaky footage. What do you do?"*
 

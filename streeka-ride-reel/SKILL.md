@@ -89,6 +89,9 @@ ffmpeg -nostdin -i "VO.wav" -af "silencedetect=noise=-38dB:d=0.4" -f null /dev/n
   | grep -E "silence_start|silence_end"
 ```
 
+If the audio was recorded **while riding**, the silence map below will come back empty and the
+transcript will not be trustworthy — go to "Noisy audio" before cutting anything.
+
 The silence map gives you phrase boundaries before you import anything. Long gaps between
 phrases are a gift — Sam often leaves a real pause where the script asked for one, and the cut
 should be built around it rather than imposing it.
@@ -140,6 +143,7 @@ aligned, on **separate tracks**, with long stretches carrying nothing.
 
 Do not use `add_captions`. Auto-captioning every word produces flicker-length orphans and reads
 as generated even when the styling is right. This account's text is designed, not transcribed.
+If Sam explicitly asks for word-by-word captions, author them with `add_texts` — see "Noisy audio".
 
 Where the picture is doing the work — a held silence, a landscape, the payoff shot — put nothing
 on screen at all. That restraint is most of the style.
@@ -188,6 +192,54 @@ left for Sam:
 
 Update the draft file with a build record: what was built, the frame table, and anything learned
 about the footage or the tooling.
+
+## Noisy audio — talking to camera while riding
+
+Filming while riding puts a loud, *varying* wind and road floor under the voice. Two tools you
+would normally reach for both fail on it. Observed on IMG_8149 (2026-08-20).
+
+**Palmier's ASR invents sentences from road noise.** `get_transcript` and `add_captions` produced
+"Yeah, so I'm just gonna go and get some breakfast" out of ~1.5s of pure noise — twice, at two
+different cut points — and mistimed real words by ~0.5s, which is enough to make you trim into a
+word. Never trim a boundary on Palmier's word timings alone on this kind of audio.
+
+Transcribe separately instead:
+
+```bash
+uv tool install --python cpython-3.12.13-macos-aarch64-none mlx-whisper   # see arch note below
+mlx_whisper --model mlx-community/whisper-large-v3-turbo --language en \
+  --word-timestamps True --output-format json --output-dir /tmp/scratch audio.wav
+```
+
+`uv` picks the x86_64 framework Python by default and mlx then fails to load with an
+"incompatible architecture" dlopen error — pin an aarch64 interpreter as above.
+
+**Whisper stretches word end-times across silence.** A word before a two-second pause is reported
+as two seconds long, so whisper's inter-word gaps are *not* pauses and will not find dead air.
+Use whisper for word identity and order only; get silence from the envelope.
+
+**`silencedetect` returns zero silences** — the noise floor sits above any threshold you would
+pick, even −50dB. A fixed gate on the voice band fails too, because road noise swings ~10dB and
+a loud stretch scores as speech. What works is a **locally adaptive** floor:
+
+```
+band-pass 300–3400Hz  →  RMS at 20ms  →  threshold = 20th percentile over ±4s, +7dB
+```
+
+Validate the mask against a span you know is speech and one you know is noise before trusting it.
+On IMG_8149 that separated 92% / 5%, and correctly rejected a loud-road stretch a fixed gate
+had scored as speech.
+
+**Then measure the result, do not eyeball it.** Count silence runs over 0.5s in the export:
+the IMG_8149 recut went from 21 runs / 19.4s / 2.3s longest, to 2 runs / 1.3s / 0.7s longest.
+
+**If captions are wanted on this footage**, author them yourself with `add_texts` from the whisper
+word timings — map each word through its clip's `trimStartFrame` to a timeline frame — rather than
+letting `add_captions` transcribe. You get correct text, correct timing, and no phantom lines.
+(The designed two-tier text system in Step 5 is still the default for this account; see the note
+there. Sam asked for word-by-word captions on IMG_8149 specifically.)
+
+---
 
 ---
 

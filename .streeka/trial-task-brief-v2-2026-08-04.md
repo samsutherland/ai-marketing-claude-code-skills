@@ -1,6 +1,17 @@
 # Paid Trial Task v2 — Content & Growth Marketing Manager
 
 **Created:** 2026-08-04
+**Amended:** 2026-08-15, three changes.
+1. Deliverable 7 now reads "around 14 a week, seven per account". The original wording was
+   ambiguous between 14 and 28 and Tim Reyes had to ask. Any candidate sent the earlier wording
+   must get the clarification so everyone answers the same question.
+2. **Payment is now a flat AUD $60, not "your hourly rate".** Candidates who accept a monthly
+   retainer never quote an hourly, which left nothing to invoice against. Flat is consistent
+   across candidates and removes any argument about whether it took 5 hours or 9.
+3. **The deadline is now anchored to the send date** ("five days from today") rather than to
+   confirming a rate, which no longer happens. And the submission address is called out
+   explicitly with a link-expiry warning — a candidate's Reel expired before it could be
+   reviewed on 2026-08-13.
 **Tests against:** `.streeka/role-spec-content-engine-2026-08-04.md`
 **Supersedes:** the v1 trial task, which tested strategy creation. That's no longer the job.
 **Paid:** at the candidate's rate, on submission, whether or not they're hired.
@@ -119,8 +130,8 @@ Hi [Name],
 
 Thanks for applying for the Content & Growth Marketing Manager role at Streeka.
 
-The next step is a **paid trial task** — about 5–6 hours, paid at your hourly rate on submission
-whether or not we go ahead. Tell me your rate and I'll confirm before you start.
+The next step is a **paid trial task** — about 5–6 hours, **flat AUD $60 on submission**, whether
+or not we go ahead. Wise is easiest at your end unless you'd rather something else.
 
 It's real work. Everything you produce is something we'd actually publish.
 
@@ -170,8 +181,9 @@ Turn one of your scripts into a short email to our subscriber list. Roughly 150�
 What you'd send me each week, and what result would make you stop doing something.
 
 **7. How you'd hit the real volume.**
-The actual job is a video a day on each of two accounts — around 14 a week — published to Instagram,
-Facebook, TikTok and YouTube Shorts. We have caption styles and templates already built.
+The actual job is a video a day on each of two accounts — around 14 a week, seven per account —
+published to Instagram, Facebook, TikTok and YouTube Shorts. We have caption styles and templates
+already built.
 
 Tell me in a short paragraph: how you'd structure a week to sustain that, and roughly how long one
 edit takes you once templates are set. I'm not looking for a promise, I'm looking for how you think
@@ -181,11 +193,13 @@ about throughput.
 Which tools you used and where you changed what they gave you. I use AI heavily and expect you to.
 I only want to know how you work.
 
-### Deadline
+### Deadline and where to send it
 
-Five days. Say so if you need longer — thinking matters more than speed.
+**Five days from today.** Say so if you need longer — thinking matters more than speed.
 
-Send to [email] with your rate.
+Send everything to [SAM: insert Streeka M365 address]. For the Reel and anything large, a
+WeTransfer or Drive link is fine — just make sure the link lasts more than a few days, and tell
+me if it has an expiry.
 
 Sam
 

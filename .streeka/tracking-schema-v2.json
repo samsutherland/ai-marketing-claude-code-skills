@@ -1,0 +1,321 @@
+{
+  "schema_version": 2,
+  "generated": "2026-08-22",
+  "source_of_truth": "This file is authoritative for event and property names, types, and allowed values. .streeka/tracking-requirements-2026-08-22.md explains the reasoning. If the two disagree, this file wins.",
+  "conventions": {
+    "event_name": "^[a-z][a-z0-9_]*$",
+    "event_style": "object_action, past tense",
+    "property_name": "^[a-z][a-z0-9_]*$",
+    "enum_values": "lowercase snake_case, closed sets only, no free text in grouping properties"
+  },
+  "global_properties": [
+    { "name": "tracking_schema_version", "type": "integer", "required": true, "description": "Value of schema_version at emit time. Increment on any breaking change." },
+    { "name": "app_version", "type": "string", "required": true, "description": "Semantic app version, e.g. 1.3.0" },
+    { "name": "build_number", "type": "string", "required": true },
+    { "name": "platform", "type": "enum", "enum": "platform", "required": true }
+  ],
+  "enums": {
+    "platform": ["ios", "ipados", "android"],
+    "auth_method": ["native_password", "apple", "google", "email_code"],
+    "auth_step": ["email", "password", "code", "name", "consent"],
+    "auth_reason": [
+      "invalid_credentials", "invalid_code", "code_expired", "account_exists",
+      "account_not_found", "network_unavailable", "server_error", "rate_limited",
+      "unexpected_error"
+    ],
+    "provider": ["garmin", "wahoo"],
+    "acquisition_source": ["organic", "paid_search", "paid_social", "referral", "unknown"],
+    "subscription_status": ["free", "trial", "paid", "churned"],
+    "toggle_state": ["expanded", "contracted"],
+    "workout_source": ["manual", "garmin", "wahoo"],
+    "entry_point": ["cold_start", "deep_link", "tab_bar", "drawer", "plan", "paywall", "settings", "onboarding"]
+  },
+  "user_properties": [
+    { "name": "revenuecat_app_user_id", "type": "string", "required": true, "set_when": "SDK init and at auth_succeeded", "requirement": "A1" },
+    { "name": "subscription_status", "type": "enum", "enum": "subscription_status", "required": true, "set_when": "RevenueCat entitlement change", "requirement": "A4" },
+    { "name": "trial_started_at", "type": "datetime", "required": false, "requirement": "A4" },
+    { "name": "paid_started_at", "type": "datetime", "required": false, "requirement": "A4" },
+    { "name": "churned_at", "type": "datetime", "required": false, "requirement": "A4" },
+    { "name": "acquisition_source", "type": "enum", "enum": "acquisition_source", "required": true, "set_when": "first open", "requirement": "A5" },
+    { "name": "attribution_source_id", "type": "string", "required": false, "set_when": "AdAttributionKit postback received", "requirement": "A5" },
+    { "name": "attribution_tier", "type": "integer", "required": false, "description": "AdAttributionKit postback data tier, 0-3, if derivable" }
+  ],
+  "revenuecat_attributes": [
+    { "name": "$mixpanelDistinctId", "type": "string", "required": true, "set_when": "SDK init, before any purchase is possible", "requirement": "A1" }
+  ],
+  "events": [
+    {
+      "name": "app_installed", "group": "acquisition", "requirement": "B1",
+      "when": "First launch after install, before any gate is shown",
+      "properties": [
+        { "name": "acquisition_source", "type": "enum", "enum": "acquisition_source", "required": true },
+        { "name": "attribution_source_id", "type": "string", "required": false }
+      ]
+    },
+    {
+      "name": "app_opened", "group": "acquisition",
+      "when": "Every foreground",
+      "properties": [
+        { "name": "is_first_open", "type": "boolean", "required": true },
+        { "name": "seconds_since_last_open", "type": "integer", "required": false }
+      ]
+    },
+    {
+      "name": "auth_screen_viewed", "group": "auth", "requirement": "B1",
+      "when": "The login wall is displayed. This is the first screen in the product.",
+      "properties": [
+        { "name": "entry_point", "type": "enum", "enum": "entry_point", "required": true }
+      ]
+    },
+    {
+      "name": "auth_started", "group": "auth", "requirement": "B1",
+      "when": "User begins an auth attempt",
+      "properties": [
+        { "name": "method", "type": "enum", "enum": "auth_method", "required": true },
+        { "name": "entry_point", "type": "enum", "enum": "entry_point", "required": true }
+      ]
+    },
+    {
+      "name": "auth_step_viewed", "group": "auth", "requirement": "B1",
+      "when": "Each auth step is displayed",
+      "properties": [
+        { "name": "step", "type": "enum", "enum": "auth_step", "required": true },
+        { "name": "method", "type": "enum", "enum": "auth_method", "required": true },
+        { "name": "step_index", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "auth_submitted", "group": "auth", "requirement": "B1",
+      "when": "User submits a step",
+      "properties": [
+        { "name": "step", "type": "enum", "enum": "auth_step", "required": true },
+        { "name": "method", "type": "enum", "enum": "auth_method", "required": true }
+      ]
+    },
+    {
+      "name": "auth_failed", "group": "auth", "requirement": "B2",
+      "when": "An auth attempt is rejected",
+      "notes": "reason must never be 'unknown'. Unmapped failures use 'unexpected_error' AND must populate error_code and error_domain.",
+      "properties": [
+        { "name": "step", "type": "enum", "enum": "auth_step", "required": true },
+        { "name": "method", "type": "enum", "enum": "auth_method", "required": true },
+        { "name": "reason", "type": "enum", "enum": "auth_reason", "required": true },
+        { "name": "error_code", "type": "string", "required": false, "required_if": "reason == unexpected_error" },
+        { "name": "error_domain", "type": "string", "required": false, "required_if": "reason == unexpected_error" }
+      ]
+    },
+    {
+      "name": "auth_abandoned", "group": "auth", "requirement": "B3",
+      "when": "User leaves auth without completing it",
+      "properties": [
+        { "name": "step", "type": "enum", "enum": "auth_step", "required": true },
+        { "name": "method", "type": "enum", "enum": "auth_method", "required": true },
+        { "name": "seconds_on_step", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "auth_succeeded", "group": "auth", "requirement": "A2",
+      "when": "Identity established. Call Mixpanel identify() and RevenueCat logIn() here, not earlier.",
+      "properties": [
+        { "name": "method", "type": "enum", "enum": "auth_method", "required": true },
+        { "name": "is_new_user", "type": "boolean", "required": true }
+      ]
+    },
+    {
+      "name": "onboarding_started", "group": "onboarding", "requirement": "B4",
+      "when": "First onboarding screen after auth",
+      "properties": [
+        { "name": "entry_point", "type": "enum", "enum": "entry_point", "required": true }
+      ]
+    },
+    {
+      "name": "onboarding_step_viewed", "group": "onboarding", "requirement": "B4",
+      "when": "Each onboarding step displayed",
+      "properties": [
+        { "name": "step_id", "type": "string", "required": true },
+        { "name": "step_index", "type": "integer", "required": true },
+        { "name": "step_name", "type": "string", "required": true }
+      ]
+    },
+    {
+      "name": "onboarding_step_completed", "group": "onboarding", "requirement": "B5",
+      "when": "Step completed",
+      "properties": [
+        { "name": "step_id", "type": "string", "required": true },
+        { "name": "step_index", "type": "integer", "required": true },
+        { "name": "seconds_on_step", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "onboarding_step_skipped", "group": "onboarding",
+      "when": "Step skipped",
+      "properties": [
+        { "name": "step_id", "type": "string", "required": true },
+        { "name": "step_index", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "onboarding_abandoned", "group": "onboarding", "requirement": "B3",
+      "when": "Exit before onboarding completion",
+      "properties": [
+        { "name": "last_step_id", "type": "string", "required": true },
+        { "name": "last_step_index", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "onboarding_completed", "group": "onboarding", "requirement": "B4",
+      "when": "Final onboarding step completed",
+      "properties": [
+        { "name": "steps_total", "type": "integer", "required": true },
+        { "name": "duration_seconds", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "wearable_connection_started", "group": "activation",
+      "when": "Connection flow begins",
+      "properties": [{ "name": "provider", "type": "enum", "enum": "provider", "required": true }]
+    },
+    {
+      "name": "wearable_connected", "group": "activation",
+      "when": "Connection succeeds",
+      "properties": [{ "name": "provider", "type": "enum", "enum": "provider", "required": true }]
+    },
+    {
+      "name": "wearable_connection_failed", "group": "activation",
+      "when": "Connection fails",
+      "properties": [
+        { "name": "provider", "type": "enum", "enum": "provider", "required": true },
+        { "name": "reason", "type": "string", "required": true }
+      ]
+    },
+    {
+      "name": "wearable_connection_skipped", "group": "activation",
+      "when": "User skips connecting a device",
+      "properties": [{ "name": "provider", "type": "enum", "enum": "provider", "required": false }]
+    },
+    {
+      "name": "plan_setup_started", "group": "activation",
+      "when": "Plan setup begins",
+      "properties": [{ "name": "entry_point", "type": "enum", "enum": "entry_point", "required": true }]
+    },
+    {
+      "name": "plan_generated", "group": "activation",
+      "when": "A plan is successfully created",
+      "properties": [
+        { "name": "goal_type", "type": "string", "required": true },
+        { "name": "weeks", "type": "integer", "required": true },
+        { "name": "hours_per_week", "type": "number", "required": true }
+      ]
+    },
+    {
+      "name": "plan_generation_failed", "group": "activation",
+      "when": "Plan generation fails",
+      "properties": [{ "name": "reason", "type": "string", "required": true }]
+    },
+    {
+      "name": "plan_viewed", "group": "activation",
+      "when": "Plan displayed",
+      "properties": [{ "name": "source", "type": "enum", "enum": "entry_point", "required": true }]
+    },
+    {
+      "name": "paywall_shown", "group": "monetisation",
+      "when": "Paywall displayed",
+      "properties": [
+        { "name": "placement", "type": "string", "required": true },
+        { "name": "offering_id", "type": "string", "required": true }
+      ]
+    },
+    {
+      "name": "paywall_dismissed", "group": "monetisation",
+      "when": "Paywall dismissed without purchase",
+      "properties": [
+        { "name": "placement", "type": "string", "required": true },
+        { "name": "seconds_shown", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "trial_started", "group": "monetisation", "requirement": "D5",
+      "when": "Trial begins. Replaces the legacy paywall_converted event.",
+      "notes": "Mirror for funnel joins only. RevenueCat is the source of truth for counting trials.",
+      "properties": [
+        { "name": "product_id", "type": "string", "required": true },
+        { "name": "price", "type": "number", "required": true },
+        { "name": "currency", "type": "string", "required": true }
+      ]
+    },
+    {
+      "name": "subscription_started", "group": "monetisation",
+      "when": "Paid subscription begins",
+      "notes": "Mirror for funnel joins only. RevenueCat owns revenue reporting.",
+      "properties": [
+        { "name": "product_id", "type": "string", "required": true },
+        { "name": "price", "type": "number", "required": true },
+        { "name": "currency", "type": "string", "required": true },
+        { "name": "from_trial", "type": "boolean", "required": true }
+      ]
+    },
+    {
+      "name": "subscription_cancelled", "group": "monetisation",
+      "when": "Cancellation registered",
+      "properties": [
+        { "name": "product_id", "type": "string", "required": true },
+        { "name": "days_active", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "subscription_expired", "group": "monetisation",
+      "when": "Access ends",
+      "properties": [
+        { "name": "product_id", "type": "string", "required": true },
+        { "name": "days_active", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "sami_opened", "group": "engagement",
+      "when": "Chat opened. Replaces both 'SAMI Opened' and 'sami_opened'.",
+      "properties": [{ "name": "entry_point", "type": "enum", "enum": "entry_point", "required": true }]
+    },
+    {
+      "name": "sami_message_sent", "group": "engagement",
+      "when": "User sends a chat message. Replaces both 'SAMI Message Sent' and 'sami_message_sent'.",
+      "properties": [
+        { "name": "message_index", "type": "integer", "required": true },
+        { "name": "session_message_count", "type": "integer", "required": true }
+      ]
+    },
+    {
+      "name": "workout_logged", "group": "engagement",
+      "when": "A workout is recorded",
+      "properties": [
+        { "name": "source", "type": "enum", "enum": "workout_source", "required": true },
+        { "name": "workout_type", "type": "string", "required": true }
+      ]
+    },
+    {
+      "name": "plan_week_toggled", "group": "engagement", "requirement": "D2",
+      "when": "A plan week row is expanded or contracted",
+      "notes": "Replaces all 29 'Overall Plan Week {N} Expanded/Contracted' events.",
+      "properties": [
+        { "name": "week_number", "type": "integer", "required": true },
+        { "name": "state", "type": "enum", "enum": "toggle_state", "required": true }
+      ]
+    }
+  ],
+  "retired_events": {
+    "policy": "Dual-fire alongside the new event for at least one full release, then mark hidden or dropped in the Mixpanel Lexicon. Do not delete emit sites until the comparison window in .streeka/onboarding-baseline-2026-08-22.md has closed.",
+    "mappings": {
+      "paywall_converted": "trial_started",
+      "auth_success": "auth_succeeded",
+      "Streeka Sign In Success (interactive)": "auth_succeeded",
+      "Streeka Sign In Success (native password)": "auth_succeeded",
+      "Streeka Sign Up Success (native password)": "auth_succeeded",
+      "SAMI Opened": "sami_opened",
+      "SAMI Message Sent": "sami_message_sent",
+      "onboarding_stage_viewed": "onboarding_step_viewed",
+      "onboarding_stage_committed": "onboarding_step_completed",
+      "Overall Plan Week {N} Expanded": "plan_week_toggled",
+      "Overall Plan Week {N} Contracted": "plan_week_toggled",
+      "$ae_iap": "DISABLE. RevenueCat owns purchases."
+    }
+  }
+}

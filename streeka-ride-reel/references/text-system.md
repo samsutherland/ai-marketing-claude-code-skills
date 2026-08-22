@@ -97,6 +97,124 @@ Rules that make it read as designed rather than transcribed:
 Reference build: `.streeka/draft-reel-mossy-no-fuel-2026-08-11.md`, v2 — 98 words, 29 text
 clips, 25 seconds.
 
+## The other system — word captions + a standing header
+
+**This is a different look from everything above, and it is the right one for talking-to-camera
+explainers where the words are the content.** The two-tier system exists because on a ride reel
+the picture does the work and text is punctuation. On a post-it-wall or desk-piece-to-camera,
+the viewer is following an argument, and every word needs to be on screen.
+
+Extracted 2026-08-15 from four reference posts Sam collected in `~/Downloads/captionexamples`
+(Road to Bowral weeks 2 and 3, the night ride, and the "13 Weeks Until Bowral" desk piece).
+**Two of the four carry a "Made with Edits" badge** — the series has historically been captioned
+in Instagram's Edits app, not Palmier. What follows reproduces that look in Palmier.
+
+### Word captions
+
+`add_captions` with `maxWords: 1`. One word at a time, replacing in place.
+
+| Property | Value |
+|---|---|
+| `fontName` | **`SpaceGrotesk-Bold`** — the brand face. Installed; confirm in Font Book. Do not substitute. |
+| `fontSize` | 62 (on a 2160×3840 canvas — **halve it for a 1080×1920 project**) |
+| `bold` | true |
+| `fontCase` | `mixed` |
+| `color` | `#FFFFFF` — pure white here, **not** the `#F5EFE6` of the two-tier system |
+| `alignment` | `center` |
+| `outline` | **`{enabled: false}`** — captions carry no border |
+| `shadow` | **`{enabled: false}`** — nothing in this system has a shadow |
+| `transform` | `{centerX: 0.5, centerY: 0.88}` — size auto-fits per word |
+| `animation` | **`off`** |
+
+**Border on titles, no border on captions. No shadow on anything.** That split is the system;
+getting it wrong is what made the 2026-08-15 first pass look generic.
+
+**The white-background caveat.** Borderless white captions rely on the footage being darker than
+the text — which is true of every reference post (night ride, dark jersey, dark desk). On a
+white-wall shoot they sit close to the legibility floor and Instagram's compression will not
+help. Shoot against something darker, or expect to argue about it.
+
+**`animation: off` is not a style preference, it is a correctness requirement.** Every animated
+preset runs `perWordFrames: 6`. At `maxWords: 1` a large share of caption clips are 2–7 frames
+long — "a" and "going" came out at 2 frames each on a normal-paced 63-second read — so short
+words never finish animating in and render as blank frames. Two of the first three frames
+sampled on the 2026-08-15 build looked empty for exactly this reason. The caption clips
+themselves are contiguous; the animation was eating them.
+
+The corollary stands whatever you do: at one word per clip, function words flash for under a
+tenth of a second. That is inherent to the format and it is what the reference posts do.
+
+### Sizing, the only number that matters
+
+`fontSize` renders at roughly **2× the number on a 2160-wide canvas**. A first pass at 150
+produced a word spanning 75% of frame width against ~28% in the reference posts. 62 lands on
+28%. If a project is 1080 wide, start at 31.
+
+### Placement against a busy frame
+
+`centerY: 0.88`, not the 0.78 the reference posts appear to use. Those framed Sam against a wall
+or a desk with nothing to protect. A post-it wall fills the centre of frame to about `y 0.85`,
+and captions at 0.78 sat directly on the bottom row of notes — the row being talked about at
+that moment. **Measure where the content actually ends before picking a value**, and put the
+captions in the empty strip beneath it.
+
+### The standing header
+
+Streeka × Pastries lockup with "Road to Bowral" beneath it. **Assets live in `.streeka/assets/`:**
+`logo_green_transparentbg.png` (1521×303, alpha) and `pastrieslogos/8.png` (1893×1331, alpha —
+the tan-filled croissant; the other numbered files in that folder are opaque-white variants and
+are the wrong ones). Only use the lockup when the post is actually a Pastries collab.
+
+Build the lockup and its placement as **one full-frame transparent PNG** and drop it on the
+timeline as a plain image clip. That beats positioning two image clips with transforms, and it
+sidesteps text auto-fit entirely. Both logos equal width, croissant ~3.5× taller, a dark `x`
+between at ~70pt. `.streeka/assets/overlay-header-postits-v5.png` is the working example.
+
+**Do every resize before any effect.** A keyline dilated on the 1521px original and then scaled
+to 400px turns to mush. Compute final pixel sizes first, resize, then dilate.
+
+Title text beneath, as a normal text clip:
+
+| Property | Value |
+|---|---|
+| `fontName` | `SpaceGrotesk-Bold`, `fontSize` 34, `bold`, `fontCase: mixed` |
+| `alignment` | `center` |
+| `color` / `outline` | `#FFFFFF` with `{enabled: true, color: "#000000", width: 4}` |
+| `shadow` | `{enabled: false}` |
+
+**The header is centred at the top. It is not placed per-shoot.** Measured off the reference
+posts: lockup spans **x 0.19–0.81** (0.61 wide) at **centerY 0.165**, title text centred beneath
+at **centerY 0.26**. Both `centerX 0.5`.
+
+**It overlaps whatever is behind it, and that is correct.** Every reference post puts the lockup
+straight over Sam's head or the room. Do not hunt for an empty corner to tuck it into — a header
+shoved top-left or top-right to dodge the subject looks wrong, and hedging around the composition
+wasted four passes on the 2026-08-15 build before Sam said to just centre it. Centre it.
+
+The green wordmark is light against a bright wall. At the full 0.61 lockup width it reads well
+enough; do not add a keyline or a shadow to compensate.
+
+**Break the line yourself with `\n` and budget double the height you think you need.** "Road to
+Bowral" at 40pt in `width: 0.5, height: 0.10` rendered as "Road to" — the wrap fell outside the
+box and the second word vanished with no error. This is the same box-clipping failure documented
+below, and it caught this build too.
+
+### End cards
+
+Permitted on this format — see the note at the bottom of this file, which forbids *CTA* end
+cards. A date or a countdown is a checkable fact, not a call to action.
+
+The end card is the completed board held still. Build it from a plate captured with
+`capture_frame` using **`mediaRef` + `sourceSeconds`, never `timelineFrame`** — a timeline
+capture composites the caption track and bakes whatever word was on screen into the still. That
+happened on this build: the plate arrived with "hard." burned into it and the live end-card text
+sitting on top. Passing the asset's `durationSeconds` grabs the final source frame, which on a
+board piece is usually the finished board with nobody in it — the frame people screenshot.
+
+Hold it ~60 frames. Card text centred in the strip below the board, `fontSize` 44.
+
+Reference build: `.streeka/draft-reel-race-vs-fondo-postits-2026-08-15.md`.
+
 ## What reads as cheap
 
 Every one of these was in the first attempt at the WHRR reel, and together they made it look
@@ -124,6 +242,10 @@ Rules:
 
 ## Do not put on screen
 
-The Streeka name or logo, a trial URL, "link in bio", or an end card. StructuredSam is the
+The Streeka name or logo, a trial URL, "link in bio", or a CTA end card. StructuredSam is the
 founder account and the series has never carried a CTA. Everything on screen should be a fact
 that can be checked against a file.
+
+A card carrying only a date or a countdown ("9 Weeks Until Bowral") is a fact, not a CTA, and is
+fine — the series already uses that device. The prohibition is on asking the viewer for
+something.
