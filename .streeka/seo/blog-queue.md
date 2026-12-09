@@ -13,10 +13,10 @@ manual step Sam has to do; the tool has no API here.
 | # | Status | Target keyword | Working title | Angle |
 |---|---|---|---|---|
 | 1 | **drafted 2026-08-22** | ai cycling coach ftp | Can an AI cycling coach work out your FTP without a test? | Yes, and the test was always the weak link. Same argument as carousel 1. |
-| 2 | queued | best free ai cycling coach / ai cycling coach free | What you actually get from a free AI cycling coach | Where free stops working — honest, not a bait piece |
-| 3 | queued | cycling coach ai cost / price | What does an AI cycling coach cost, really? | Against a human coach at $200–400/mo. Price is the barrier riders name, not independence |
-| 4 | queued | chatgpt ai cycling coach / cycling coach ai prompt | Using ChatGPT as your cycling coach: what works, what breaks | Genuinely useful prompts, then the honest failure modes. High trust, high share |
-| 5 | queued | ai cycling coach reddit | What cyclists on Reddit actually say about AI coaching | We already did this research — `VoiceOfTheCyclistReddit.md` §8 |
+| 2 | **drafted 2026-08-25** | best free ai cycling coach / ai cycling coach free | What you actually get from a free AI cycling coach | Where free stops working — honest, not a bait piece. PR: https://github.com/samsutherland/streeka-site/pull/2 |
+| 3 | drafted 2026-08-27 | cycling coach ai cost / price | What does an AI cycling coach cost, really? | Against a human coach at $200–400/mo. Price is the barrier riders name, not independence. PR: https://github.com/samsutherland/streeka-site/pull/3 |
+| 4 | drafted 2026-09-01 | chatgpt ai cycling coach / cycling coach ai prompt | Using ChatGPT as your cycling coach: what works, what breaks | Genuinely useful prompts, then the honest failure modes. High trust, high share. PR: https://github.com/samsutherland/streeka-site/pull/4 |
+| 5 | drafted 2026-09-03 | ai cycling coach reddit | What cyclists on Reddit actually say about AI coaching | We already did this research — `VoiceOfTheCyclistReddit.md` §8. PR: https://github.com/samsutherland/streeka-site/pull/5 |
 | 6 | queued | ai cycling coach review | AI cycling coach reviews: what to look for before you trust one | Review-of-reviews; sets the criteria the category should be judged on |
 | 7 | queued | ai cycling coach app | Choosing an AI cycling coach app | Highest volume term in the set (10/mo) |
 
